@@ -18,7 +18,7 @@
 | 主语言 | Python |
 | 提交 / 最近推送 | 44 次提交 / 2026-12-12 |
 | 当前状态 | 🟢 活跃 |
-| 根目录内容 | `LICENSE/` `NOTICE.md` `docs/` `ledger/` `patents/` `templates/` `tools/` |
+| 根目录内容 | `LICENSE` `NOTICE.md` `docs/` `ledger/` `patents/` `templates/` `tools/` |
 
 > 本仓公开的是**方法、模板与可核对记录**，不是既成结论。判定与数字以带锚点的 `docs/` / `ledger/` 记录为准；未经外部复核的主张一律默认 **Suspended**，编译或自检通过不等于语义正确。
 
@@ -28,7 +28,6 @@
 |---|---|
 | [garden-leakcheck](https://github.com/yimeng2026/garden-leakcheck) | 泄露检查前置门 |
 | [garden-baserate](https://github.com/yimeng2026/garden-baserate) | 基率披露强制 |
+| [garden-cea](https://github.com/yimeng2026/garden-cea) | 产能/成本预测主张的应用域（须过本线零模型） |
 
 **完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
-
-| [garden-cea](https://github.com/yimeng2026/garden-cea) | 产能/成本预测主张的应用域（须过本线零模型） |
