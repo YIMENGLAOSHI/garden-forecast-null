@@ -22,6 +22,28 @@
 
 > 本仓公开的是**方法、模板与可核对记录**，不是既成结论。判定与数字以带锚点的 `docs/` / `ledger/` 记录为准；未经外部复核的主张一律默认 **Suspended**，编译或自检通过不等于语义正确。
 
+## 目录说明
+
+| 目录 | 用途 |
+|---|---|
+| `tools/` | `naive_baselines.py`：persistence / seasonal-naive / drift 三条天真基线 |
+| `docs/` | 判据协议 v1、立项说明书、数据纪律、复用矩阵 |
+| `templates/` | 预注册模板、阶段门评审表 |
+| `ledger/` | 追加式台账：每条判定的五态结论与原始文件哈希，只追加不改写 |
+| `patents/` | 专利判定说明（不立/模板/草案） |
+
+## 复现命令
+
+```bash
+# 自测（与 CI 一致）
+python3 tools/naive_baselines.py --selftest
+
+# 对一条历史序列给出三条基线的预测
+python3 tools/naive_baselines.py --series 1,2,3,4,5,6,7,8,9,10 --horizon 3
+```
+
+未在本机验证：无。
+
 ## 🔗 关联项目
 
 | 项目 | 关系 |
